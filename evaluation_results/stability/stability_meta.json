@@ -1,0 +1,19 @@
+{
+  "sample_id": "qrdata_original_qrdata_35_35",
+  "sample_token": "35_35",
+  "n_runs_per_condition": 10,
+  "perturbation_prompts": [
+    "Use a Poisson approximation and report the event rate (lambda). Round to one decimal place.",
+    "Approximate with a Poisson model: what is the estimated rate parameter lambda? Round to the nearest tenth.",
+    "Estimate the Poisson event rate from the data and provide lambda rounded to 1 decimal place.",
+    "Under a Poisson assumption, compute the rate parameter (lambda). Round to one decimal.",
+    "Using a Poisson distribution approximation, find the expected event count per interval (lambda). Round to tenths.",
+    "Please infer the Poisson rate lambda from the sample and round to the nearest tenth.",
+    "Treat the count process as Poisson and estimate lambda; return one decimal place.",
+    "For a Poisson approximation, what is the fitted event-rate parameter lambda? Round to 0.1.",
+    "Estimate the Poisson mean rate (lambda) and round your answer to one decimal place.",
+    "Compute the Poisson rate parameter lambda from this dataset approximation and round to tenths."
+  ],
+  "raw_runs_csv": "../evaluation_results/stability/stability_runs.csv",
+  "table_csv": "../evaluation_results/stability/table_stability.csv"
+}

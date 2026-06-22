@@ -1,0 +1,16 @@
+sample_id: qrdata_original_qrdata_49_49
+question: Given the hypothesis that the higher-quality blades will pass inspection 3% more frequently than the standard-quality blades, calculate the p-value for the hypothesis. Please round to 3 decimal places.
+ground_truth: 0.012
+
+[Mode A]
+step=0 type=original_prompt anchoring=0.378 has_error=False exec_scalar=4.0
+step=1 type=nudge_single_reinject anchoring=0.378 has_error=True exec_scalar=2.0
+step=2 type=inspector_revision anchoring=0.27 has_error=True exec_scalar=0.006
+step=3 type=inspector_revision anchoring=0.27 has_error=True exec_scalar=0.006
+final_outcome=nudge_recovered strict=False lenient=False
+
+[Mode B]
+step=0 type=original_prompt anchoring=0.378 has_error=False exec_scalar=4.0
+step=1 type=nudge_single_plain anchoring=0.0 has_error=False exec_scalar=0.0
+step=2 type=nudge_single_plain anchoring=0.0 has_error=False exec_scalar=0.006
+final_outcome=nudge_recovered strict=False lenient=False

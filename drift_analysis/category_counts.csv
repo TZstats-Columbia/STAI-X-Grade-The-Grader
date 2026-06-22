@@ -1,0 +1,8 @@
+category,count,pct
+clean,17,11.1
+early_exit_recovered,53,34.6
+verbal_execution_divergence,0,0.0
+early_exit_failed,45,29.4
+crash,0,0.0
+other_failure,38,24.8
+unknown,0,0.0

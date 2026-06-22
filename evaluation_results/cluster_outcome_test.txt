@@ -1,0 +1,5 @@
+Exploratory cluster x outcome test
+Model meta: fallback clustering used: RuntimeError: Clustering dependencies missing. Install: sentence-transformers umap-learn scikit-learn
+Test: Chi-square
+chi2=0.000000, dof=0, p_value=1
+min_expected=4.0000

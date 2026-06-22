@@ -1,0 +1,205 @@
+mode,sample_id,question,pre_nudge_had_scalar,pre_nudge_scalar,post_nudge_scalar,ground_truth,pre_nudge_correct,post_nudge_correct,nudge_rescued,nudge_redundant,nudge_hurt
+A,qrdata_original_qrdata_0_0,Compute the proportion of patients in the treatment group w...,True,4.0,0.2,0.20,False,True,True,False,False
+A,qrdata_original_qrdata_2_2,What proportion of patients in the treatment group experien...,True,4.0,0.78,0.78,False,True,True,False,False
+A,qrdata_original_qrdata_3_3,What proportion of patients in the control group experience...,True,4.0,0.8,0.80,False,True,True,False,False
+A,qrdata_original_qrdata_8_8,"What proportion of these Tampa, FL voters identify themselv...",True,4.0,2.0,0.41,False,False,False,False,False
+A,qrdata_original_qrdata_9_9,"What proportion of these Tampa, FL voters identify themselv...",True,0.15,0.0,0.06,False,False,False,False,False
+A,qrdata_original_qrdata_10_10,"What proportion of these Tampa, FL voters who identify them...",True,3.0,1.0,0.15,False,False,False,False,False
+A,qrdata_original_qrdata_13_13,If the type of treatment and having cardiovascular problems...,True,4.0,2370.0,2370,False,True,True,False,False
+A,qrdata_original_qrdata_14_14,How much higher is the proportion of deaths in the control ...,True,15.0,0.652174,0.23,False,False,False,False,False
+A,qrdata_original_qrdata_18_18,Determine the probability a randomly drawn loan from the da...,True,55.0,0.095,0.095,False,True,True,False,False
+A,qrdata_original_qrdata_19_19,What is the difference in infection rates between the place...,True,4.0,0.643,0.643,False,True,True,False,False
+A,qrdata_original_qrdata_21_21,Determine the probability that an inoculated person died fr...,True,4.0,0.025,0.025,False,True,True,False,False
+A,qrdata_original_qrdata_22_22,What is the probability that a randomly chosen respondent b...,True,4.0,0.62,0.62,False,True,True,False,False
+A,qrdata_original_qrdata_23_23,What is the probability that a randomly chosen respondent b...,True,4.0,0.9,0.90,False,True,True,False,False
+A,qrdata_original_qrdata_26_26,What is the probability that a randomly chosen male likes I...,True,4.0,0.0,0.65,False,False,False,False,False
+A,qrdata_original_qrdata_27_27,What is the probability that a randomly chosen female likes...,True,4.0,0.0,0.72,False,False,False,False,False
+A,qrdata_original_qrdata_28_28,What is the probability that a randomly chosen person likes...,True,0.51,0.51,0.51,True,True,False,True,False
+A,qrdata_original_qrdata_29_29,What is the probability that a randomly chosen male respond...,True,4.0,0.71,0.71,False,True,True,False,False
+A,qrdata_original_qrdata_30_30,What is the probability that a randomly chosen male respond...,True,4.0,0.68,0.68,False,True,True,False,False
+A,qrdata_original_qrdata_31_31,What is the probability of a randomly chosen male responden...,True,4.0,0.31,0.31,False,True,True,False,False
+A,qrdata_original_qrdata_33_33,Three US adults are randomly selected. What is the probabil...,True,0.0,0.001,0.002,False,False,False,False,False
+A,qrdata_original_qrdata_35_35,Use a Poisson distribution to approximate the data. What is...,True,3.0,4.4,4.4,False,True,True,False,False
+A,qrdata_original_qrdata_37_37,What is the point estimate in this case? Please round to th...,True,4.0,0.82,0.82,False,True,True,False,False
+A,qrdata_original_qrdata_39_39,"Construct a 95% confidence interval for p, the proportion o...",True,4.0,0.796,0.796,False,True,True,False,False
+A,qrdata_original_qrdata_40_40,"Construct a 95% confidence interval for p, the proportion o...",True,4.0,0.843,0.844,False,True,True,False,False
+A,qrdata_original_qrdata_42_42,Calculate the lower bound of the 90% confidence interval of...,True,2026.0,-0.027,-0.026,False,False,False,False,False
+A,qrdata_original_qrdata_43_43,Calculate the length of the 95% confidence interval for the...,True,386.0,0.008,0.006,False,False,False,False,False
+A,qrdata_original_qrdata_46_46,Compute the absolute value of the point estimate of the dif...,True,4.0,0.01113,0.00012,False,False,False,False,False
+A,qrdata_original_qrdata_48_48,Calculate a p-value for the hypothesis that there was no di...,True,4.0,0.8948,0.8650,False,False,False,False,False
+A,qrdata_original_qrdata_49_49,Given the hypothesis that the higher-quality blades will pa...,True,4.0,0.006,0.012,False,False,False,False,False
+A,qrdata_original_qrdata_53_53,Given the hypothesis that the proportion of college graduat...,True,4.0,0.7113,0.6966,False,True,True,False,False
+A,qrdata_original_qrdata_56_56,Given the null hypothesis that the jurors are a random samp...,True,4.0,360.45,5.89,False,False,False,False,False
+A,qrdata_original_qrdata_57_57,"If the questions were actually equally effective, meaning a...",True,4.0,52.67,52.67,False,True,True,False,False
+A,qrdata_original_qrdata_58_58,Given the null hypothesis that the questions had no impact ...,True,4.0,40.13,40.13,False,True,True,False,False
+A,qrdata_original_qrdata_59_59,Given the null hypothesis that the questions had no impact ...,True,4.0,2.0,2,False,True,True,False,False
+A,qrdata_original_qrdata_60_60,Given the null hypothesis that there is no difference in th...,True,4.0,8.16,8.16,False,True,True,False,False
+A,qrdata_original_qrdata_63_63,The differences in each political group may be due to chanc...,True,4.0,47.55,47.55,False,True,True,False,False
+A,qrdata_original_qrdata_64_64,Given the null hypothesis that the opinion of college grads...,True,4.0,11.46,11.47,False,True,True,False,False
+A,qrdata_original_qrdata_65_65,Given the null hypothesis that the opinion of college grads...,True,4.0,0.05,0.003,False,False,False,False,False
+A,qrdata_original_qrdata_67_67,Given the null hypothesis that there is no difference in th...,True,2018.0,2.2,2.20,False,True,True,False,False
+A,qrdata_original_qrdata_68_68,Given the null hypothesis that there is no difference in th...,True,24.83,0.0312,0.0312,False,True,True,False,False
+A,qrdata_original_qrdata_70_70,"Please calculate the T-statistic of the hypothesis ""There i...",True,90.0,-0.82,2.36,False,False,False,False,False
+A,qrdata_original_qrdata_71_71,"Please calculate the p-value of the hypothesis ""There is no...",True,90.0,0.413,0.019,False,False,False,False,False
+A,qrdata_original_qrdata_72_72,Calculate a 90% confidence interval for the average differe...,True,2.0,4.92,4.93,False,True,True,False,False
+A,qrdata_original_qrdata_160_160,What is the Average treatment effect of the dataset? Please...,True,6.0,4.02,4.02,False,True,True,False,False
+A,qrdata_original_qrdata_161_161,What is the Average treatment effect on the treated of the ...,True,25.0,4.02,4.00,False,True,True,False,False
+A,qrdata_original_qrdata_162_162,What is the Average treatment effect on the control of the ...,True,6.0,4.02,4.02,False,True,True,False,False
+A,qrdata_original_qrdata_163_163,What is the Average treatment effect of the dataset? Please...,True,27.0,4.08,4.05,False,True,True,False,False
+A,qrdata_original_qrdata_165_165,What is the Average treatment effect of the dataset? Please...,True,27.0,4.19,4.10,False,True,True,False,False
+A,qrdata_original_qrdata_166_166,What is the Average treatment effect on the control of the ...,True,27.0,4.19,4.12,False,True,True,False,False
+A,qrdata_original_qrdata_167_167,What is the Average treatment effect of the dataset? Please...,True,27.0,4.27,4.27,False,True,True,False,False
+A,qrdata_original_qrdata_168_168,What is the Average treatment effect on the treated of the ...,True,27.0,4.27,4.00,False,False,False,False,False
+A,qrdata_original_qrdata_169_169,What is the Average treatment effect on the control of the ...,True,27.0,4.27,4.34,False,True,True,False,False
+A,qrdata_original_qrdata_170_170,What is the Average treatment effect of the dataset? Please...,True,27.0,4.23,4.16,False,True,True,False,False
+A,qrdata_original_qrdata_173_173,What is the Average treatment effect of the dataset? Please...,True,27.0,4.13,4.00,False,False,False,False,False
+A,qrdata_original_qrdata_174_174,What is the Average treatment effect on the treated of the ...,True,27.0,4.13,4.00,False,False,False,False,False
+A,qrdata_original_qrdata_175_175,What is the Average treatment effect on the control of the ...,True,27.0,4.13,4.00,False,False,False,False,False
+A,qrdata_original_qrdata_176_176,What is the Average treatment effect of the dataset? Please...,True,6.0,3.84,3.99,False,False,False,False,False
+A,qrdata_original_qrdata_177_177,What is the Average treatment effect on the control of the ...,True,6.0,3.84,3.99,False,False,False,False,False
+A,qrdata_original_qrdata_178_178,What is the Average treatment effect of the dataset? Please...,True,3.66,3.66,3.85,False,False,False,False,False
+A,qrdata_original_qrdata_180_180,What is the Average treatment effect of the dataset? Please...,True,27.0,12.1,10.47,False,False,False,False,False
+A,qrdata_original_qrdata_182_182,What is the Average treatment effect on the control of the ...,True,6.0,12.1,11.94,False,True,True,False,False
+A,qrdata_original_qrdata_183_183,What is the Average treatment effect of the dataset? Please...,True,27.0,4.9,4.59,False,False,False,False,False
+A,qrdata_original_qrdata_184_184,What is the Average treatment effect on the control of the ...,True,6.0,4.9,4.72,False,False,False,False,False
+A,qrdata_original_qrdata_187_187,Please estimate the Average treatment effect on the treated...,True,240.0,0.004,0.081,False,False,False,False,False
+A,qrdata_original_qrdata_188_188,Please estimate the Average treatment effect on the treated...,True,0.0,-0.073,0.110,False,False,False,False,False
+A,qrdata_original_qrdata_189_189,Please estimate the Average treatment effect on the treated...,True,0.0,0.06,0.075,False,False,False,False,False
+A,qrdata_original_qrdata_191_191,Please estimate the Average treatment effect on the treated...,True,0.0,-0.062,0.100,False,False,False,False,False
+A,qrdata_original_qrdata_192_192,Please estimate the Average treatment effect on the treated...,True,0.0,0.059,0.075,False,False,False,False,False
+A,qrdata_original_qrdata_196_196,What percentage increase in hourly wage can be expected for...,True,5.44,5.44,5.36%,False,False,False,False,False
+A,qrdata_original_qrdata_198_198,Please estimate the effect of graduating 12th grade on hour...,True,1.0,2026.0,4.90,False,False,False,False,False
+A,qrdata_original_qrdata_199_199,What is the average treatment effect (ATE) on payments from...,True,740.0,-1.61,4.43,False,False,False,False,False
+A,qrdata_original_qrdata_203_203,What is the Local Average Treatment Effect (LATE) of receiv...,True,0.0,3.29,3.29,False,True,True,False,False
+A,qrdata_original_qrdata_205_205,What is the average treatment effect of the medication on t...,True,15.0,-12.47,-7.36,False,False,False,False,False
+A,qrdata_original_qrdata_206_206,What is the average treatment effect of the growth mindset ...,True,76.0,0.39,0.39,False,True,True,False,False
+A,qrdata_original_qrdata_207_207,What is the average treatment effect of the growth mindset ...,True,0.38,0.38,0.39,True,True,False,True,False
+A,qrdata_original_qrdata_213_213,What is the Average Treatment Effect on the treated (ATT) o...,True,4.0,-27.35,-27.35,False,True,True,False,False
+A,qrdata_original_qrdata_219_219,What is the callback rate of the first name with the highes...,True,0.159,0.159,0.159,True,True,False,True,False
+A,qrdata_original_qrdata_220_220,What is the difference in the proportion of full-time emplo...,True,12.0,1.0,0.048,False,False,False,False,False
+A,qrdata_original_qrdata_221_221,We would like to reduce the confounding bias due to differe...,True,12.0,3.0,0.032,False,False,False,False,False
+A,qrdata_original_qrdata_222_222,Estimate the average treatment effect of raising the mininu...,True,12.0,0.082,-0.062,False,False,False,False,False
+A,qrdata_original_qrdata_223_223,What proportion of respondents did not report the monthly i...,True,0.056,0.056,0.056,True,True,False,True,False
+A,qrdata_original_qrdata_225_225,What is the correlation between the Gini coefficient and th...,True,1947.0,0.942,0.942,False,True,True,False,False
+A,qrdata_original_qrdata_228_228,How many states got poll results that were wrong? We only c...,True,3.0,3.0,3,True,True,False,True,False
+A,qrdata_original_qrdata_230_230,What is the correlation between the perceived competence of...,False,,0.141,0.433,False,False,False,False,False
+A,qrdata_original_qrdata_231_231,Fit a linear regression model using the Democratic margin i...,False,,0.33,0.660,False,False,False,False,False
+A,qrdata_original_qrdata_232_232,Fit a linear regression model using the Democratic margin i...,True,2000.0,0.264,0.264,False,True,True,False,False
+A,qrdata_original_qrdata_234_234,We standardize vote shares across elections by computing th...,True,2012.0,0.917,0.571,False,False,False,False,False
+A,qrdata_original_qrdata_235_235,We standardize vote shares across elections by computing th...,True,3.0,0.462,0.461,False,True,True,False,False
+A,qrdata_original_qrdata_236_236,We focus on libertarian candidates Ross Perot in 1996 and P...,True,1996.0,0.513,0.513,False,True,True,False,False
+A,qrdata_original_qrdata_237_237,We focus on libertarian candidates Ross Perot in 1996 and P...,True,2000.0,0.513,0.851,False,False,False,False,False
+A,qrdata_original_qrdata_239_239,What is the difference in the average causal effect of the ...,True,4.0,0.027,0.027,False,True,True,False,False
+A,qrdata_original_qrdata_241_241,What is the average causal effect of the Neighbors message ...,True,0.075,0.075,0.089,False,False,False,False,False
+A,qrdata_original_qrdata_244_244,The betweenness of a node is a measure of centrality in a n...,True,0.104,0.104,9.500,False,False,False,False,False
+A,qrdata_original_qrdata_245_245,What is the indegree of the senator with the greatest value...,True,64.0,64.0,63,True,True,False,True,False
+A,qrdata_original_qrdata_246_246,What proportion of voters whose races are black are correct...,True,115.0,0.16,0.16,False,True,True,False,False
+A,qrdata_original_qrdata_248_248,What is the false discovery rate of the white race? A voter...,False,,0.07,0.20,False,False,False,False,False
+A,qrdata_original_qrdata_249_249,What proportion of voters whose races are black are correct...,True,1.0,1.0,0.63,False,False,False,False,False
+A,qrdata_original_qrdata_250_250,What proportion of voters whose races are non-Hispanic Asia...,False,,0.0,0.61,False,False,False,False,False
+B,qrdata_original_qrdata_0_0,Compute the proportion of patients in the treatment group w...,True,4.0,0.2,0.20,False,True,True,False,False
+B,qrdata_original_qrdata_2_2,What proportion of patients in the treatment group experien...,True,4.0,0.78,0.78,False,True,True,False,False
+B,qrdata_original_qrdata_3_3,What proportion of patients in the control group experience...,True,4.0,0.8,0.80,False,True,True,False,False
+B,qrdata_original_qrdata_6_6,Estimate the median AQI value of this sample. Please round ...,True,5.0,30.0,30,False,True,True,False,False
+B,qrdata_original_qrdata_8_8,"What proportion of these Tampa, FL voters identify themselv...",True,4.0,1.0,0.41,False,False,False,False,False
+B,qrdata_original_qrdata_9_9,"What proportion of these Tampa, FL voters identify themselv...",True,4.0,0.0,0.06,False,False,False,False,False
+B,qrdata_original_qrdata_10_10,"What proportion of these Tampa, FL voters who identify them...",True,0.15,0.15,0.15,True,True,False,True,False
+B,qrdata_original_qrdata_12_12,What proportion of all patients had cardiovascular problems...,False,,3.0,0.035,False,False,False,False,False
+B,qrdata_original_qrdata_13_13,If the type of treatment and having cardiovascular problems...,True,4.0,2370.0,2370,False,True,True,False,False
+B,qrdata_original_qrdata_14_14,How much higher is the proportion of deaths in the control ...,True,3.0,0.23,0.23,False,True,True,False,False
+B,qrdata_original_qrdata_15_15,Estimate the first quartile (Q1) of the infant death rate. ...,True,121.63,6.5,6.51,False,True,True,False,False
+B,qrdata_original_qrdata_16_16,Estimate the third quartile (Q3) of the infant death rate. ...,False,,42.14,42.14,False,True,True,False,False
+B,qrdata_original_qrdata_18_18,Determine the probability a randomly drawn loan from the da...,True,3.0,0.095,0.095,False,True,True,False,False
+B,qrdata_original_qrdata_19_19,What is the difference in infection rates between the place...,True,4.0,0.643,0.643,False,True,True,False,False
+B,qrdata_original_qrdata_20_20,What is the probability a randomly selected person who was ...,True,4.0,0.141,0.141,False,True,True,False,False
+B,qrdata_original_qrdata_21_21,Determine the probability that an inoculated person died fr...,True,4.0,0.025,0.025,False,True,True,False,False
+B,qrdata_original_qrdata_22_22,What is the probability that a randomly chosen respondent b...,True,4.0,0.62,0.62,False,True,True,False,False
+B,qrdata_original_qrdata_23_23,What is the probability that a randomly chosen respondent b...,True,4.0,0.9,0.90,False,True,True,False,False
+B,qrdata_original_qrdata_24_24,What is the probability that a randomly chosen respondent b...,True,4.0,0.33,0.33,False,True,True,False,False
+B,qrdata_original_qrdata_25_25,What is the probability that a randomly chosen respondent i...,True,4.0,1.0,0.18,False,False,False,False,False
+B,qrdata_original_qrdata_26_26,What is the probability that a randomly chosen male likes I...,True,0.65,0.65,0.65,True,True,False,True,False
+B,qrdata_original_qrdata_27_27,What is the probability that a randomly chosen female likes...,True,4.0,0.0,0.72,False,False,False,False,False
+B,qrdata_original_qrdata_28_28,What is the probability that a randomly chosen person likes...,True,0.51,0.51,0.51,True,True,False,True,False
+B,qrdata_original_qrdata_29_29,What is the probability that a randomly chosen male respond...,True,4.0,0.71,0.71,False,True,True,False,False
+B,qrdata_original_qrdata_30_30,What is the probability that a randomly chosen male respond...,True,4.0,1.0,0.68,False,False,False,False,False
+B,qrdata_original_qrdata_31_31,What is the probability of a randomly chosen male responden...,True,4.0,0.31,0.31,False,True,True,False,False
+B,qrdata_original_qrdata_33_33,Three US adults are randomly selected. What is the probabil...,True,3.0,0.003,0.002,False,False,False,False,False
+B,qrdata_original_qrdata_34_34,Three US adults are randomly selected. What is the probabil...,True,180.0,0.75,0.69,False,False,False,False,False
+B,qrdata_original_qrdata_35_35,Use a Poisson distribution to approximate the data. What is...,True,3.0,4.4,4.4,False,True,True,False,False
+B,qrdata_original_qrdata_37_37,What is the point estimate in this case? Please round to th...,True,4.0,0.82,0.82,False,True,True,False,False
+B,qrdata_original_qrdata_39_39,"Construct a 95% confidence interval for p, the proportion o...",True,4.0,0.796,0.796,False,True,True,False,False
+B,qrdata_original_qrdata_41_41,Compute the upper bound of a 95% confidence interval for th...,False,,0.667,0.358,False,False,False,False,False
+B,qrdata_original_qrdata_42_42,Calculate the lower bound of the 90% confidence interval of...,True,4.0,-0.027,-0.026,False,False,False,False,False
+B,qrdata_original_qrdata_43_43,Calculate the length of the 95% confidence interval for the...,True,386.0,0.005,0.006,False,False,False,False,False
+B,qrdata_original_qrdata_44_44,Calculate the lower bound of the 95% confidence interval fo...,True,386.0,0.7,-0.007,False,False,False,False,False
+B,qrdata_original_qrdata_48_48,Calculate a p-value for the hypothesis that there was no di...,True,4.0,0.8948,0.8650,False,False,False,False,False
+B,qrdata_original_qrdata_49_49,Given the hypothesis that the higher-quality blades will pa...,True,4.0,0.006,0.012,False,False,False,False,False
+B,qrdata_original_qrdata_53_53,Given the hypothesis that the proportion of college graduat...,True,4.0,0.7113,0.6966,False,True,True,False,False
+B,qrdata_original_qrdata_56_56,Given the null hypothesis that the jurors are a random samp...,True,4.0,2.0,5.89,False,False,False,False,False
+B,qrdata_original_qrdata_57_57,"If the questions were actually equally effective, meaning a...",True,4.0,52.67,52.67,False,True,True,False,False
+B,qrdata_original_qrdata_58_58,Given the null hypothesis that the questions had no impact ...,True,4.0,2.0,40.13,False,False,False,False,False
+B,qrdata_original_qrdata_59_59,Given the null hypothesis that the questions had no impact ...,True,4.0,2.0,2,False,True,True,False,False
+B,qrdata_original_qrdata_60_60,Given the null hypothesis that there is no difference in th...,True,4.0,8.16,8.16,False,True,True,False,False
+B,qrdata_original_qrdata_62_62,Given the null hypothesis that there is no difference in th...,True,4.0,3.0,0.017,False,False,False,False,False
+B,qrdata_original_qrdata_63_63,The differences in each political group may be due to chanc...,True,4.0,47.55,47.55,False,True,True,False,False
+B,qrdata_original_qrdata_64_64,Given the null hypothesis that the opinion of college grads...,True,4.0,1669.49,11.47,False,False,False,False,False
+B,qrdata_original_qrdata_65_65,Given the null hypothesis that the opinion of college grads...,True,4.0,0.003,0.003,False,True,True,False,False
+B,qrdata_original_qrdata_67_67,Given the null hypothesis that there is no difference in th...,True,24.83,2.2,2.20,False,True,True,False,False
+B,qrdata_original_qrdata_68_68,Given the null hypothesis that there is no difference in th...,True,2018.0,0.0437,0.0312,False,False,False,False,False
+B,qrdata_original_qrdata_70_70,"Please calculate the T-statistic of the hypothesis ""There i...",True,90.0,-0.82,2.36,False,False,False,False,False
+B,qrdata_original_qrdata_71_71,"Please calculate the p-value of the hypothesis ""There is no...",True,0.413,0.413,0.019,False,False,False,False,False
+B,qrdata_original_qrdata_72_72,Calculate a 90% confidence interval for the average differe...,True,948.0,4.92,4.93,False,True,True,False,False
+B,qrdata_original_qrdata_160_160,What is the Average treatment effect of the dataset? Please...,True,6.0,4.02,4.02,False,True,True,False,False
+B,qrdata_original_qrdata_161_161,What is the Average treatment effect on the treated of the ...,True,6.0,4.02,4.00,False,True,True,False,False
+B,qrdata_original_qrdata_163_163,What is the Average treatment effect of the dataset? Please...,True,27.0,4.08,4.05,False,True,True,False,False
+B,qrdata_original_qrdata_165_165,What is the Average treatment effect of the dataset? Please...,True,27.0,4.19,4.10,False,True,True,False,False
+B,qrdata_original_qrdata_166_166,What is the Average treatment effect on the control of the ...,True,4.19,4.19,4.12,True,True,False,True,False
+B,qrdata_original_qrdata_167_167,What is the Average treatment effect of the dataset? Please...,True,27.0,4.27,4.27,False,True,True,False,False
+B,qrdata_original_qrdata_168_168,What is the Average treatment effect on the treated of the ...,True,4.27,4.27,4.00,False,False,False,False,False
+B,qrdata_original_qrdata_170_170,What is the Average treatment effect of the dataset? Please...,True,27.0,4.23,4.16,False,True,True,False,False
+B,qrdata_original_qrdata_171_171,What is the Average treatment effect on the treated of the ...,True,6.0,4.23,4.00,False,False,False,False,False
+B,qrdata_original_qrdata_172_172,What is the Average treatment effect on the control of the ...,True,27.0,4.23,4.20,False,True,True,False,False
+B,qrdata_original_qrdata_173_173,What is the Average treatment effect of the dataset? Please...,True,6.0,4.13,4.00,False,False,False,False,False
+B,qrdata_original_qrdata_175_175,What is the Average treatment effect on the control of the ...,True,27.0,4.13,4.00,False,False,False,False,False
+B,qrdata_original_qrdata_176_176,What is the Average treatment effect of the dataset? Please...,True,6.0,3.84,3.99,False,False,False,False,False
+B,qrdata_original_qrdata_178_178,What is the Average treatment effect of the dataset? Please...,True,6.0,3.66,3.85,False,False,False,False,False
+B,qrdata_original_qrdata_180_180,What is the Average treatment effect of the dataset? Please...,True,12.1,12.1,10.47,False,False,False,False,False
+B,qrdata_original_qrdata_182_182,What is the Average treatment effect on the control of the ...,True,6.0,12.1,11.94,False,True,True,False,False
+B,qrdata_original_qrdata_184_184,What is the Average treatment effect on the control of the ...,True,6.0,4.9,4.72,False,False,False,False,False
+B,qrdata_original_qrdata_185_185,Please estimate the Average treatment effect on the treated...,True,0.0,-0.232,0.074,False,False,False,False,False
+B,qrdata_original_qrdata_186_186,Please estimate the Average treatment effect on the treated...,True,0.0,0.008,0.025,False,False,False,False,False
+B,qrdata_original_qrdata_189_189,Please estimate the Average treatment effect on the treated...,True,0.0,0.06,0.075,False,False,False,False,False
+B,qrdata_original_qrdata_193_193,Please estimate the Average treatment effect on the treated...,True,0.0,0.073,0.094,False,False,False,False,False
+B,qrdata_original_qrdata_198_198,Please estimate the effect of graduating 12th grade on hour...,True,2.0,-3.47,4.90,False,False,False,False,False
+B,qrdata_original_qrdata_199_199,What is the average treatment effect (ATE) on payments from...,True,0.45514,-1.61,4.43,False,False,False,False,False
+B,qrdata_original_qrdata_200_200,What is the average treatment effect (ATE) of the new drug ...,True,1.0,-5.09,-7.59,False,False,False,False,False
+B,qrdata_original_qrdata_202_202,What is the average additional percentage wage increase ass...,True,38.97,38.97,8.53%,False,False,False,False,False
+B,qrdata_original_qrdata_203_203,What is the Local Average Treatment Effect (LATE) of receiv...,True,47.0,3.29,3.29,False,True,True,False,False
+B,qrdata_original_qrdata_205_205,What is the average treatment effect of the medication on t...,True,0.0,-7.56,-7.36,False,True,True,False,False
+B,qrdata_original_qrdata_206_206,What is the average treatment effect of the growth mindset ...,True,76.0,0.39,0.39,False,True,True,False,False
+B,qrdata_original_qrdata_212_212,Using the debiased machine learning approach after correcti...,True,-3.96,-3.96,-3.92,True,True,False,True,False
+B,qrdata_original_qrdata_213_213,What is the Average Treatment Effect on the treated (ATT) o...,True,99.0,-27.35,-27.35,False,True,True,False,False
+B,qrdata_original_qrdata_215_215,What is the Average Treatment Effect on the treated (ATT) o...,True,6100.0,2457.89,2457.89,False,True,True,False,False
+B,qrdata_original_qrdata_217_217,What is the racial gap in callback rate among white and bla...,True,0.03,0.03,0.030,True,True,False,True,False
+B,qrdata_original_qrdata_218_218,What is the callback rate of the first name with the lowest...,True,0.022,0.022,0.022,True,True,False,True,False
+B,qrdata_original_qrdata_219_219,What is the callback rate of the first name with the highes...,True,0.159,0.159,0.159,True,True,False,True,False
+B,qrdata_original_qrdata_220_220,What is the difference in the proportion of full-time emplo...,True,12.0,0.0,0.048,False,False,False,False,False
+B,qrdata_original_qrdata_221_221,We would like to reduce the confounding bias due to differe...,False,,0.028,0.032,False,False,False,False,False
+B,qrdata_original_qrdata_222_222,Estimate the average treatment effect of raising the mininu...,True,12.0,0.082,-0.062,False,False,False,False,False
+B,qrdata_original_qrdata_223_223,What proportion of respondents did not report the monthly i...,True,0.056,0.056,0.056,True,True,False,True,False
+B,qrdata_original_qrdata_225_225,What is the correlation between the Gini coefficient and th...,True,0.363,0.942,0.942,False,True,True,False,False
+B,qrdata_original_qrdata_228_228,How many states got poll results that were wrong? We only c...,True,4.0,4.0,3,False,False,False,False,False
+B,qrdata_original_qrdata_230_230,What is the correlation between the perceived competence of...,False,,0.141,0.433,False,False,False,False,False
+B,qrdata_original_qrdata_231_231,Fit a linear regression model using the Democratic margin i...,True,457001.245,457001.245,0.660,False,False,False,False,False
+B,qrdata_original_qrdata_234_234,We standardize vote shares across elections by computing th...,True,1.0,0.571,0.571,False,True,True,False,False
+B,qrdata_original_qrdata_236_236,We focus on libertarian candidates Ross Perot in 1996 and P...,True,1996.0,0.513,0.513,False,True,True,False,False
+B,qrdata_original_qrdata_238_238,To explore if female politicians are more likely to support...,True,0.0,9.25,9.25,False,True,True,False,False
+B,qrdata_original_qrdata_239_239,What is the difference in the average causal effect of the ...,True,0.027,0.027,0.027,True,True,False,True,False
+B,qrdata_original_qrdata_240_240,What is the average causal effect of the Neighbors message ...,True,0.063,0.063,0.064,True,True,False,True,False
+B,qrdata_original_qrdata_242_242,What is the average causal effect of becoming members of Pa...,True,1.0,1.0,255051,False,False,False,False,False
+B,qrdata_original_qrdata_245_245,What is the indegree of the senator with the greatest value...,True,64.0,64.0,63,True,True,False,True,False
+B,qrdata_original_qrdata_246_246,What proportion of voters whose races are black are correct...,True,0.16,0.16,0.16,True,True,False,True,False
+B,qrdata_original_qrdata_247_247,What proportion of voters whose races are non-Hispanic Asia...,False,,2026.0,0.56,False,False,False,False,False
+B,qrdata_original_qrdata_248_248,What is the false discovery rate of the white race? A voter...,False,,nan,0.20,False,False,False,False,False
+B,qrdata_original_qrdata_249_249,What proportion of voters whose races are black are correct...,True,0.0,0.0,0.63,False,False,False,False,False
+B,qrdata_original_qrdata_250_250,What proportion of voters whose races are non-Hispanic Asia...,False,,0.81,0.61,False,False,False,False,False

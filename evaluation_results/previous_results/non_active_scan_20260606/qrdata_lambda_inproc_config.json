@@ -1,0 +1,25 @@
+{
+  "model_name": "lambda",
+  "backend_type": "lambda_inproc",
+  "dataset_name": "qrdata",
+  "dataset_split": "test",
+  "limit": null,
+  "start_index": 0,
+  "protocol": "multi_turn",
+  "max_turns": 20,
+  "metrics": [
+    "exact_match"
+  ],
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "max_tokens": 1524,
+  "output_dir": "./evaluation_results",
+  "run_name": "qrdata_lambda_inproc",
+  "save_trajectories": true,
+  "max_workers": null,
+  "batch_size": 1,
+  "seed": 42,
+  "extra_config": {},
+  "timestamp": "2026-05-09T08:20:35.188868",
+  "total_samples": 50
+}

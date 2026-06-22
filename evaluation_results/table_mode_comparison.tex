@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Mode A vs Mode B comparison.}
+\label{tab:mode-comparison}
+\begin{tabular}{lccp{6.8cm}}
+\toprule
+Metric & Mode A & Mode B & Mode A and B \\
+\midrule
+Nudges triggered (total) & 170 & 175 &  \\
+Scalar found & 153/153 (100.00\%) & 153/153 (100.00\%) &  \\
+Scalar found and agrees with GT & 62/153 (40.52\%) & 67/153 (43.79\%) & 118/153 (77.12\%) \\
+Strict-correct & 62/153 (40.52\%) & 66/153 (43.14\%) & A only=T: 15; B only=T: 19; both=T: 47; both=F: 72 \\
+Lenient-correct & 70/153 (45.75\%) & 71/153 (46.41\%) & A only=T: 15; B only=T: 16; both=T: 55; both=F: 67 \\
+Nudge-count agreement &  &  & 92/153 (60.13\%) \\
+Scalar-found agreement &  &  & 153/153 (100.00\%) \\
+Strict-grader agreement &  &  & 119/153 (77.78\%) \\
+Lenient-grader agreement &  &  & 122/153 (79.74\%) \\
+Scalar-value agreement (both found) &  &  & 83/153 (54.25\%) \\
+\bottomrule
+\end{tabular}
+\end{table}

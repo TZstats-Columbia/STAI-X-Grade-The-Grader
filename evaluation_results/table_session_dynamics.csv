@@ -1,0 +1,15 @@
+mode,metric,early_half,late_half
+A,N samples,76,77
+A,Strict accuracy (%),56.58,24.68
+A,Lenient accuracy (%),65.79,25.97
+A,Nudge trigger rate (%),69.74,58.44
+A,Mean anchoring (code turns),0.2619,0.2025
+A,Pct clean,15.79,24.68
+A,Pct failed,1.32,3.90
+B,N samples,76,77
+B,Strict accuracy (%),57.89,28.57
+B,Lenient accuracy (%),60.53,32.47
+B,Nudge trigger rate (%),78.95,59.74
+B,Mean anchoring (code turns),0.0495,0.0743
+B,Pct clean,10.53,23.38
+B,Pct failed,6.58,3.90

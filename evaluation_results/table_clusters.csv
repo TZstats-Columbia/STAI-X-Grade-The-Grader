@@ -1,0 +1,3 @@
+cluster_id,topic_label,n,strict_accuracy_pct,lenient_accuracy_pct,pct_clean,pct_nudge_recovered,pct_failed,mean_nudge_count
+C0,mixed numerical,153,40.5,45.8,20.3,61.4,2.6,1.11
+All,all samples,153,40.5,45.8,20.3,61.4,2.6,1.11

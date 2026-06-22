@@ -1,0 +1,2 @@
+nudge_mode,n_samples,n_drifted,drift_rate,onset_turn_mean,onset_turn_median,onset_turn_stdev,onset_tokens_mean,onset_tokens_median,onset_tokens_stdev,onset_sec_mean,onset_sec_median,onset_sec_stdev
+A,153,39,0.255,1.13,1.0,0.34,1864.03,1785.0,770.22,11.58,9.74,8.36

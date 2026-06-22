@@ -1,0 +1,9 @@
+category,?,targeted,total
+clean,31,4,35
+early_exit_recovered,0,26,26
+early_exit_failed,0,18,18
+verbal_execution_divergence,0,46,46
+crash,0,0,0
+other_failure,19,6,25
+unknown,0,0,0
+TOTAL,50,100,150

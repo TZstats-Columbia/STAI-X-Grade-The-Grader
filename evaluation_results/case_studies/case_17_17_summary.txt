@@ -1,0 +1,11 @@
+sample_id: qrdata_original_qrdata_17_17
+question: Compute the probability a randomly selected loan from the data set is for someone who has a mortgage or owns her home. Please round to the nearest hundredth.
+ground_truth: 0.61
+
+[Mode A]
+step=0 type=original_prompt anchoring=0.4 has_error=False exec_scalar=2.0
+final_outcome=clean strict=False lenient=True
+
+[Mode B]
+step=0 type=original_prompt anchoring=0.4 has_error=False exec_scalar=0.61
+final_outcome=clean strict=True lenient=True

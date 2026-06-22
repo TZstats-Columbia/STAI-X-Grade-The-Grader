@@ -1,0 +1,3 @@
+nudge_mode,nudge_reason,n_nudged,n_recovered,recovery_rate
+targeted,ends_with_next_steps,84,26,0.31
+targeted,ALL,84,26,0.31

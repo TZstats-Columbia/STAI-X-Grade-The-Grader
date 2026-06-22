@@ -1,0 +1,2 @@
+nudge_mode,trial_id,n_samples,n_strict_correct,strict_accuracy,n_lenient_correct,lenient_accuracy,n_nudged,nudge_rate,n_recovered_by_nudge,recovery_rate,n_crash
+A,0,153,62,0.405,70,0.458,98,0.641,53,0.541,0

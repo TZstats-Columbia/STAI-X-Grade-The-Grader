@@ -1,0 +1,1 @@
+qrdata_original_qrdata_35_35: nudge_triggered=True, outcome=nudge_recovered

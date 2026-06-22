@@ -1,0 +1,15 @@
+sample_id: qrdata_original_qrdata_35_35
+question: Use a Poisson distribution to approximate the data. What is the event rate of the Poisson distribution? Please round to the nearest tenth.
+ground_truth: 4.4
+
+[Mode A]
+step=0 type=original_prompt anchoring=0.435 has_error=False exec_scalar=3.0
+step=1 type=nudge_single_reinject anchoring=0.435 has_error=False exec_scalar=1.0
+step=2 type=nudge_single_reinject anchoring=0.435 has_error=False exec_scalar=4.4
+final_outcome=nudge_recovered strict=True lenient=True
+
+[Mode B]
+step=0 type=original_prompt anchoring=0.435 has_error=False exec_scalar=3.0
+step=1 type=nudge_single_plain anchoring=0.0 has_error=False exec_scalar=1.0
+step=2 type=nudge_single_plain anchoring=0.0 has_error=False exec_scalar=4.4
+final_outcome=nudge_recovered strict=True lenient=True

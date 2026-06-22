@@ -1,0 +1,44 @@
+{
+  "n": 153,
+  "alpha": 0.05,
+  "strict_pass": {
+    "k": 47,
+    "pct": 30.7,
+    "ci_lo": 23.5,
+    "ci_hi": 38.7
+  },
+  "lenient_pass": {
+    "k": 23,
+    "pct": 15.0,
+    "ci_lo": 9.8,
+    "ci_hi": 21.7
+  },
+  "human_verified": {
+    "k": 136,
+    "pct": 88.9,
+    "ci_lo": 82.8,
+    "ci_hi": 93.4
+  },
+  "grading_run_success": {
+    "k": 149,
+    "pct": 97.4,
+    "ci_lo": 93.4,
+    "ci_hi": 99.3
+  },
+  "recall_lenient": {
+    "tp": 8,
+    "fn": 128,
+    "n_denom": 136,
+    "pct": 5.9,
+    "ci_lo": 2.6,
+    "ci_hi": 11.3
+  },
+  "precision": {
+    "observed_fp": 0,
+    "n": 153,
+    "observed_precision": 1.0,
+    "rule_of_three_upper_bound_97_5pct": 0.0196,
+    "rule_of_three_upper_bound_pct": 2.0,
+    "note": "97.5% one-sided upper bound on true FP rate: 3/153 approx 2.0%"
+  }
+}

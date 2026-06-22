@@ -1,0 +1,9 @@
+mode,characteristic,target,n,p_value,cramers_v,effect_size_label
+A,variable_type,lenient_binary,153,0.00024541,0.329638,moderate
+A,analysis_type,outcome_4class,153,0.04232154,0.206475,moderate
+A,variable_type,strict_binary,153,0.00286566,0.27665,moderate
+B,variable_type,lenient_binary,153,0.0110924,0.242576,moderate
+B,variable_type,outcome_4class,153,0.02805287,0.215005,moderate
+B,variable_type,strict_binary,153,0.01486971,0.234547,moderate
+B,modeling_required,strict_binary,153,0.02224268,0.184828,small
+B,analysis_type,strict_binary,153,0.03404135,0.210203,moderate

@@ -1,0 +1,52 @@
+{
+  "n_samples": 153,
+  "note": "final_lenient_correct was not computed in the original pipeline run (all None). with_nudge lenient counts are 0. no_nudge lenient counts come from this ablation run.",
+  "with_nudge": {
+    "strict_correct": 50,
+    "strict_accuracy_pct": 32.7,
+    "lenient_correct": 23,
+    "lenient_accuracy_pct": 15.0
+  },
+  "without_nudge": {
+    "pre_nudge_scalar_found": "55 / 153",
+    "strict_correct": 17,
+    "strict_accuracy_pct": 11.1,
+    "lenient_correct": 25,
+    "lenient_accuracy_pct": 16.3
+  },
+  "nudge_marginal_value": {
+    "strict_delta_pp": 21.6,
+    "lenient_delta_pp": -1.3,
+    "comment": "with_nudge minus without_nudge accuracy (pp = percentage points)"
+  },
+  "by_outcome_category": {
+    "clean": {
+      "n": 31,
+      "no_nudge_strict": 2,
+      "no_nudge_lenient": 4,
+      "with_nudge_strict": 2,
+      "with_nudge_lenient": 2
+    },
+    "error_recovered": {
+      "n": 24,
+      "no_nudge_strict": 9,
+      "no_nudge_lenient": 13,
+      "with_nudge_strict": 11,
+      "with_nudge_lenient": 5
+    },
+    "nudge_recovered": {
+      "n": 94,
+      "no_nudge_strict": 6,
+      "no_nudge_lenient": 8,
+      "with_nudge_strict": 37,
+      "with_nudge_lenient": 16
+    },
+    "failed": {
+      "n": 4,
+      "no_nudge_strict": 0,
+      "no_nudge_lenient": 0,
+      "with_nudge_strict": 0,
+      "with_nudge_lenient": 0
+    }
+  }
+}

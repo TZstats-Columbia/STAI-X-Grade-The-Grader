@@ -1,0 +1,4 @@
+target,A_p_value,A_cramers_v,A_significant,B_p_value,B_cramers_v,B_significant,both_significant
+outcome_4class,0.20254195,0.166845,False,0.02805287,0.215005,True,False
+strict_binary,0.00286566,0.276650,True,0.01486971,0.234547,True,True
+lenient_binary,0.00024541,0.329638,True,0.01109240,0.242576,True,True

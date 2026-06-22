@@ -1,0 +1,35 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "LAMBDA: prepare local config",
+      "type": "shell",
+      "command": "python scripts/setup_lambda_config.py --allow-missing-key --silent",
+      "runOptions": {
+        "runOn": "folderOpen"
+      },
+      "presentation": {
+        "reveal": "never",
+        "panel": "shared",
+        "focus": false,
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "QRData: check upstream updates",
+      "type": "shell",
+      "command": "python scripts/check_qrdata_updates.py --silent-up-to-date",
+      "runOptions": {
+        "runOn": "folderOpen"
+      },
+      "presentation": {
+        "reveal": "never",
+        "panel": "shared",
+        "focus": false,
+        "clear": false
+      },
+      "problemMatcher": []
+    }
+  ]
+}

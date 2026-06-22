@@ -1,0 +1,4 @@
+Strategy,Strict correct,Strict %,Lenient correct,Lenient %
+With nudge (current pipeline),50,32.7%,23,15.0%
+Without nudge — strict grading only,17,11.1%,—,—
+Without nudge — lenient grading,—,—,25,16.3%

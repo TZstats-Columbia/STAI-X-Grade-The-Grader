@@ -1,0 +1,3 @@
+nudge_mode,n_samples_with_plan,alignment_mean,alignment_median,o_p_disagreement_mean,o_p_disagreement_median,inspector_signal_rate_mean,inspector_signal_rate_median,n_turns_mean,total_tokens_mean
+?,0,,,,,,,0.0,
+targeted,0,,,,,1.0,1.0,2.9,866.96

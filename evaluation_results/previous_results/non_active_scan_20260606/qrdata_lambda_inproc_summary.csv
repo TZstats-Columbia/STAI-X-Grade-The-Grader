@@ -1,0 +1,51 @@
+sample_id,dataset_name,query,ground_truth,prediction,success,execution_time,total_turns,has_ground_truth,metric_exact_match
+qrdata_original_qrdata_0_0,qrdata_original,Compute the proportion of patients in the treatment group who had a stroke by the end of their first...,0.20,0.2,True,10.58877420425415,2,True,1.0
+qrdata_original_qrdata_1_1,qrdata_original,What proportion of patients in the treatment group were pain free 24 hours after receiving acupunctu...,0.23,0.23,True,10.539283990859985,2,True,1.0
+qrdata_original_qrdata_2_2,qrdata_original,What proportion of patients in the treatment group experienced improvement in symptoms? Please round...,0.78,0.78,True,8.100841522216797,2,True,1.0
+qrdata_original_qrdata_3_3,qrdata_original,What proportion of patients in the control group experienced improvement in symptoms? Please round t...,0.80,0.8,True,13.687620639801025,1,True,1.0
+qrdata_original_qrdata_4_4,qrdata_original,In which group did a higher percentage of patients experience improvement in symptoms? Please answer...,control group,57.14,True,8.190478801727295,2,True,0.0
+qrdata_original_qrdata_5_5,qrdata_original,How many participants were included in the survey?,1691,1691.0,True,3.357051134109497,1,True,1.0
+qrdata_original_qrdata_6_6,qrdata_original,Estimate the median AQI value of this sample. Please round to the nearest integer.,30,30.0,True,16.172555446624756,2,True,1.0
+qrdata_original_qrdata_7_7,qrdata_original,Estimate the interquartile range of AQI in this sample. Please round to the nearest hundredth.,19.50,19.5,True,35.60647988319397,1,True,1.0
+qrdata_original_qrdata_8_8,qrdata_original,"What proportion of these Tampa, FL voters identify themselves as conservatives? Please round to the ...",0.41,0.41,True,13.517940998077393,1,True,1.0
+qrdata_original_qrdata_9_9,qrdata_original,"What proportion of these Tampa, FL voters identify themselves as conservatives and are in favor of t...",0.06,0.15,True,7.756339073181152,2,True,0.0
+qrdata_original_qrdata_10_10,qrdata_original,"What proportion of these Tampa, FL voters who identify themselves as conservatives are also in favor...",0.15,0.0,True,39.97743821144104,1,True,0.0
+qrdata_original_qrdata_11_11,qrdata_original,Determine if the following statement is true or false. Be careful: The reasoning may be wrong even i...,true,0.0,True,12.362858295440674,2,True,0.0
+qrdata_original_qrdata_12_12,qrdata_original,What proportion of all patients had cardiovascular problems? Please round to the nearest thousandth.,0.035,0.04,True,24.570654153823853,1,True,0.0
+qrdata_original_qrdata_13_13,qrdata_original,"If the type of treatment and having cardiovascular problems were independent, about how many patient...",2370,2370.0,True,10.305469751358032,2,True,1.0
+qrdata_original_qrdata_14_14,qrdata_original,How much higher is the proportion of deaths in the control group than in the treatment group? Please...,0.23,0.88,True,23.590266227722168,3,True,0.0
+qrdata_original_qrdata_15_15,qrdata_original,Estimate the first quartile (Q1) of the infant death rate. Please round to the nearest hundredth.,6.51,6.5,True,9.930797100067139,2,True,1.0
+qrdata_original_qrdata_16_16,qrdata_original,Estimate the third quartile (Q3) of the infant death rate. Please round to the nearest hundredth.,42.14,42.14,True,8.016836166381836,2,True,1.0
+qrdata_original_qrdata_17_17,qrdata_original,Compute the probability a randomly selected loan from the data set is for someone who has a mortgage...,0.61,0.61,True,3.9277524948120117,1,True,1.0
+qrdata_original_qrdata_18_18,qrdata_original,Determine the probability a randomly drawn loan from the data set is from a joint application where ...,0.095,3.0,True,5.896812915802002,1,True,0.0
+qrdata_original_qrdata_19_19,qrdata_original,What is the difference in infection rates between the placebo and vaccine groups? Please round to th...,0.643,0.64,True,7.162899971008301,2,True,1.0
+qrdata_original_qrdata_20_20,qrdata_original,What is the probability a randomly selected person who was not inoculated died from smallpox? Please...,0.141,0.14,True,22.857879638671875,2,True,1.0
+qrdata_original_qrdata_21_21,qrdata_original,Determine the probability that an inoculated person died from smallpox. Please round to the nearest ...,0.025,0.03,True,18.359684705734253,1,True,0.0
+qrdata_original_qrdata_22_22,qrdata_original,What is the probability that a randomly chosen respondent believes the earth is warming or is a libe...,0.62,0.62,True,8.42841386795044,2,True,1.0
+qrdata_original_qrdata_23_23,qrdata_original,What is the probability that a randomly chosen respondent believes the earth is warming given that h...,0.90,0.9,True,8.353626012802124,2,True,1.0
+qrdata_original_qrdata_24_24,qrdata_original,What is the probability that a randomly chosen respondent believes the earth is warming given that h...,0.33,0.33,True,7.741274118423462,2,True,1.0
+qrdata_original_qrdata_25_25,qrdata_original,What is the probability that a randomly chosen respondent is a moderate/liberal Republican given tha...,0.18,2.0,True,9.517018556594849,2,True,0.0
+qrdata_original_qrdata_26_26,qrdata_original,What is the probability that a randomly chosen male likes In-N-Out the best? Please round to the nea...,0.65,0.65,True,7.791944980621338,2,True,1.0
+qrdata_original_qrdata_27_27,qrdata_original,What is the probability that a randomly chosen female likes In-N-Out the best? Please round to the n...,0.72,0.72,True,9.804352760314941,2,True,1.0
+qrdata_original_qrdata_28_28,qrdata_original,What is the probability that a randomly chosen person likes Umami best or that person is female? Ple...,0.51,0.51,True,8.563991785049438,2,True,1.0
+qrdata_original_qrdata_29_29,qrdata_original,What is the probability that a randomly chosen male respondent or his partner has blue eyes? Please ...,0.71,0.71,True,7.553957939147949,2,True,1.0
+qrdata_original_qrdata_30_30,qrdata_original,What is the probability that a randomly chosen male respondent with blue eyes has a partner with blu...,0.68,0.68,True,8.689445734024048,2,True,1.0
+qrdata_original_qrdata_31_31,qrdata_original,What is the probability of a randomly chosen male respondent with green eyes having a partner with b...,0.31,0.31,True,8.097911596298218,2,True,1.0
+qrdata_original_qrdata_32_32,qrdata_original,What proportion of the sample is between 180 cm and 185 cm tall? Please round to the nearest thousan...,0.117,0.12,True,7.843097686767578,2,True,1.0
+qrdata_original_qrdata_33_33,qrdata_original,Three US adults are randomly selected. What is the probability that all three are between 180 and 18...,0.002,3.0,True,4.846207141876221,1,True,0.0
+qrdata_original_qrdata_34_34,qrdata_original,Three US adults are randomly selected. What is the probability that none are between 180 and 185 cm ...,0.69,0.69,True,9.110249280929565,2,True,1.0
+qrdata_original_qrdata_35_35,qrdata_original,Use a Poisson distribution to approximate the data. What is the event rate of the Poisson distributi...,4.4,4.4,True,8.601855754852295,2,True,1.0
+qrdata_original_qrdata_36_36,qrdata_original,Calculate the lower bound of a 99% confidence interval for the level of American support for expandi...,0.819,0.83,True,11.310665130615234,2,True,1.0
+qrdata_original_qrdata_37_37,qrdata_original,What is the point estimate in this case? Please round to the nearest hundredth.,0.82,0.82,True,7.8184123039245605,2,True,1.0
+qrdata_original_qrdata_38_38,qrdata_original,Estimate the standard error of the point estimate from the Ebola survey. Please round to the nearest...,0.012,0.01,True,10.3585684299469,2,True,0.0
+qrdata_original_qrdata_39_39,qrdata_original,"Construct a 95% confidence interval for p, the proportion of New York adults who supported a quarant...",0.796,0.8,True,9.22283124923706,2,True,1.0
+qrdata_original_qrdata_40_40,qrdata_original,"Construct a 95% confidence interval for p, the proportion of New York adults who supported a quarant...",0.844,0.84,True,10.105084419250488,2,True,1.0
+qrdata_original_qrdata_41_41,qrdata_original,Compute the upper bound of a 95% confidence interval for the fraction of college-educated adults who...,0.358,0.33,True,7.440336227416992,1,True,0.0
+qrdata_original_qrdata_42_42,qrdata_original,Calculate the lower bound of the 90% confidence interval of the difference for the survival rates in...,-0.026,-0.03,True,69.87160658836365,1,True,0.0
+qrdata_original_qrdata_43_43,qrdata_original,Calculate the length of the 95% confidence interval for the effect of fish oils on heart attacks for...,0.006,0.31,True,25.30287790298462,2,True,0.0
+qrdata_original_qrdata_44_44,qrdata_original,Calculate the lower bound of the 95% confidence interval for the effect of fish oils on heart attack...,-0.007,0.0,True,32.29383063316345,1,True,0.0
+qrdata_original_qrdata_45_45,qrdata_original,"Is this study an experiment or an observational study? Please answer with ""experiment"" or ""observati...",experiment,2.0,True,11.39594030380249,3,True,0.0
+qrdata_original_qrdata_46_46,qrdata_original,Compute the absolute value of the point estimate of the difference in breast cancer death rates in t...,0.00012,0.0,True,19.913204193115234,2,True,0.0
+qrdata_original_qrdata_47_47,qrdata_original,Compute the standard error of the point estimate of the difference in breast cancer death rates in t...,0.00070,0.0,True,10.142084121704102,2,True,0.0
+qrdata_original_qrdata_48_48,qrdata_original,Calculate a p-value for the hypothesis that there was no difference in breast cancer deaths in the m...,0.8650,64.0,True,59.717058181762695,1,True,0.0
+qrdata_original_qrdata_49_49,qrdata_original,Given the hypothesis that the higher-quality blades will pass inspection 3% more frequently than the...,0.012,0.01,True,46.60123801231384,1,True,0.0

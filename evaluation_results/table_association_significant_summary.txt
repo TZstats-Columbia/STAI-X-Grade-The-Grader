@@ -1,0 +1,11 @@
+Significant association summary (criteria: p < 0.05 and Cramer's V >= 0.10)
+Total rows: 8
+
+Mode A | lenient_binary ~ variable_type | p=0.00024541 | V=0.329638 (moderate) | n=153
+Mode A | outcome_4class ~ analysis_type | p=0.04232154 | V=0.206475 (moderate) | n=153
+Mode A | strict_binary ~ variable_type | p=0.00286566 | V=0.27665 (moderate) | n=153
+Mode B | lenient_binary ~ variable_type | p=0.0110924 | V=0.242576 (moderate) | n=153
+Mode B | outcome_4class ~ variable_type | p=0.02805287 | V=0.215005 (moderate) | n=153
+Mode B | strict_binary ~ variable_type | p=0.01486971 | V=0.234547 (moderate) | n=153
+Mode B | strict_binary ~ modeling_required | p=0.02224268 | V=0.184828 (small) | n=153
+Mode B | strict_binary ~ analysis_type | p=0.03404135 | V=0.210203 (moderate) | n=153
