@@ -1,4 +1,4 @@
-# LAMBDA Framework Evaluation
+# Grade the Grader: Lessons from Evaluating an Agentic Data Analysis System
 
 > **Published:** Accepted for publication and poster presentation at the **Proceedings of STAI-X 2026** ([statsupai.org/STAIX2026](https://statsupai.org/STAIX2026/index.html)).
 > **arXiv:** [https://arxiv.org/abs/2606.24839](https://arxiv.org/abs/2606.24839)
