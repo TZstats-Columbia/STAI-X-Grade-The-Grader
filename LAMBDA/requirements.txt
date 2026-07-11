@@ -1,3 +1,5 @@
+matplotlib>=3.7.0
+numpy>=1.24.0
 gradio==4.44.1
 ipykernel==6.29.5
 ipython==8.27.0

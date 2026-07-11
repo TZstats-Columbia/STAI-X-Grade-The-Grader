@@ -74,7 +74,7 @@ After the numbered checklist, please complete the execution elements table.
 \item {\bf Dependency specification}
     \item[] Question: Is a dependency specification included?
     \item[] Answer: \answerYes{}
-    \item[] Justification: Dependency specifications are included in \texttt{LAMBDA/requirements.txt} and \texttt{DSGym/pyproject.toml}. Setup and run commands are documented in the repository \texttt{README.md} and \texttt{scripts/README.md}.
+    \item[] Justification: All dependencies needed to reproduce main-text results are specified in \texttt{LAMBDA/requirements.txt} (including \texttt{matplotlib} and \texttt{numpy} for the post-processing scripts). \texttt{DSGym/pyproject.toml} covers the full benchmark runner. Setup and run commands are documented in the repository \texttt{README.md} and \texttt{scripts/README.md}.
     \item[] Guidelines:
     \begin{itemize}
         \item Examples include \verb+requirements.txt+, \verb+environment.yml+, \verb+renv.lock+, \verb+Project.toml+, Dockerfiles, or explicit system package lists.
