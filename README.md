@@ -138,7 +138,7 @@ Judging (`scripts/judge.py`):
 
 If you use this repository or artifacts, please cite:
 
-- TZstats-Columbia (2026), *Grade the Grader: Evaluating LLM-Based Grading of Data Science Agents*, Proceedings of STAI-X 2026. arXiv: [2606.24839](https://arxiv.org/abs/2606.24839)
+- ZHeng and Hsu (2026), *Grade the Grader: Evaluating LLM-Based Grading of Data Science Agents*, Proceedings of STAI-X 2026. arXiv: [2606.24839](https://arxiv.org/abs/2606.24839)
 
 And the underlying systems:
 
