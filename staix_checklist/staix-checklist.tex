@@ -1,11 +1,13 @@
 \documentclass{article}
 
-\usepackage[preprint]{staix_2026}
+\usepackage[preprint]{staix_checklist/staix_2026}
+
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{hyperref}
 \usepackage{url}
+\usepackage{xurl} % better line-breaking for \url/\path (helps in narrow table columns)
 \usepackage{booktabs}
 \usepackage{array}
 \usepackage{tabularx}
@@ -49,10 +51,10 @@ After the numbered checklist, please complete the execution elements table.
 
 \vspace{1ex}
 \noindent
-\textbf{Paper title:} LAMBDA Framework Evaluation (DSGym QRData benchmark and drift analysis) \\
+\textbf{Paper title:} Grading the Grader: Lessons from Evaluating an Agentic Data Analysis System \\
 \textbf{Primary supported platform(s):} Ubuntu Linux (tested in dev container), Python 3.12 for DSGym and Python 3.10+ compatible analysis scripts \\
 \textbf{GitHub / code repository URL (optional):} \url{https://github.com/TZstats-Columbia/STAI-X-Grade-The-Grader} \\
-\textbf{Repository version / location (optional):} branch: main; commit: fb3ae938253dd14d0c8c0481139c7f22eb90b052 \\
+\textbf{Repository version / location (optional):} branch: main; commit: 12ca85cc97d338f27f4e3107e3d6a2e9d9ec6a70 \\
 \textbf{arXiv preprint:} \url{https://arxiv.org/abs/2606.24839} \\
 \textbf{Publication venue:} Proceedings of STAI-X 2026 (\url{https://statsupai.org/STAIX2026/index.html}); accepted for publication and poster presentation.
 
@@ -137,15 +139,16 @@ After the numbered checklist, please complete the execution elements table.
 
 \begingroup
 \scriptsize
-\setlength{\tabcolsep}{1pt}
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.08}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.10\linewidth}%
-                  >{\raggedright\arraybackslash}p{0.16\linewidth}%
-                  >{\raggedright\arraybackslash}p{0.10\linewidth}%
-                  >{\raggedright\arraybackslash}p{0.18\linewidth}%
-                  >{\raggedright\arraybackslash}p{0.10\linewidth}%
+                  >{\raggedright\arraybackslash}p{0.15\linewidth}%
+                  >{\raggedright\arraybackslash\ttfamily}p{0.10\linewidth}%
+                  >{\raggedright\arraybackslash\ttfamily}p{0.24\linewidth}%
                   >{\raggedright\arraybackslash}p{0.08\linewidth}%
-                  >{\raggedright\arraybackslash}p{0.12\linewidth}%
-                  >{\raggedright\arraybackslash}p{0.12\linewidth}@{}}
+                  >{\raggedright\arraybackslash}p{0.07\linewidth}%
+                  >{\raggedright\arraybackslash\ttfamily}p{0.13\linewidth}%
+                  >{\raggedright\arraybackslash}p{0.13\linewidth}@{}}
 \toprule
 \textbf{Paper locator} &
 \textbf{Result description and tolerance} &
@@ -172,42 +175,42 @@ After the numbered checklist, please complete the execution elements table.
 
 Main text table: mode comparison summary &
 Strict and lenient accuracy for Mode A vs Mode B on QRData; values should match exactly when using the same input run directory. &
-\texttt{scripts/generate\_paper\_results.py} &
-\texttt{python -u scripts/generate\_paper\_results.py --input-dir evaluation\_results/run\_20260509\_144605\_numerical\_rerun --output-dir evaluation\_results --run-name qrdata\_lambda\_inproc} &
+\path{scripts/generate_paper_results.py} &
+\path{python -u scripts/generate_paper_results.py --input-dir evaluation_results/run_20260509_144605_numerical_rerun --output-dir evaluation_results --run-name qrdata_lambda_inproc} &
 Included &
 Yes &
-\texttt{evaluation\_results/table\_mode\_comparison.csv} and related \texttt{.tex/.txt}; typically a few minutes on CPU. &
+\path{evaluation_results/table_mode_comparison.csv} and related \path{.tex/.txt}; typically a few minutes on CPU. &
 Uses released run artifacts; no heavy compute beyond local CSV/JSON processing and plotting. \\
 \addlinespace
 
 Main text table: all-task outcomes and nudge effectiveness &
 Per-task outcome taxonomy and nudge-related aggregates; exact match expected for a fixed input run directory. &
-\texttt{scripts/generate\_paper\_results.py} &
-\texttt{python -u scripts/generate\_paper\_results.py --input-dir evaluation\_results/run\_20260509\_144605\_numerical\_rerun --output-dir evaluation\_results --run-name qrdata\_lambda\_inproc} &
+\path{scripts/generate_paper_results.py} &
+\path{python -u scripts/generate_paper_results.py --input-dir evaluation_results/run_20260509_144605_numerical_rerun --output-dir evaluation_results --run-name qrdata_lambda_inproc} &
 Included &
 Yes &
-\texttt{evaluation\_results/table\_all\_task\_outcomes.csv} and \texttt{evaluation\_results/table\_nudge\_effectiveness.csv}; typically a few minutes on CPU. &
+\path{evaluation_results/table_all_task_outcomes.csv} and \path{evaluation_results/table_nudge_effectiveness.csv}; typically a few minutes on CPU. &
 Deterministic post-processing from stored JSON outputs; no external API calls required for this step. \\
 \addlinespace
 
 Main text figure: drift trajectory curves &
 Anchoring trajectory and drift trend views over turns/tokens/seconds; curves should match up to plotting backend and minor rendering differences. &
-\texttt{scripts/drift\_analysis.py} and \texttt{scripts/drift\_plot.py} &
-\texttt{python -u scripts/drift\_analysis.py \&\& python -u scripts/drift\_plot.py} &
+\path{scripts/drift_analysis.py} and \path{scripts/drift_plot.py} &
+\path{python -u scripts/drift_analysis.py && python -u scripts/drift_plot.py} &
 Included &
 Yes &
-\texttt{drift\_analysis/figures/fig\_drift\_trajectory\_turn.png} (and tokens/seconds variants); typically minutes on CPU. &
-Relies on local result JSON discovery under \texttt{evaluation\_results/}; no GPUs or paid APIs needed for plotting. \\
+\path{drift_analysis/figures/fig_drift_trajectory_turn.png} (and tokens/seconds variants); typically minutes on CPU. &
+Relies on local result JSON discovery under \path{evaluation_results/}; no GPUs or paid APIs needed for plotting. \\
 \addlinespace
 
 Main text figure: Panel A variant comparison (Mode A / Mode B / combined) &
 Smoothed strict/lenient performance with and without nudging; trend agreement expected, with exact values determined by selected latest run files. &
-\texttt{scripts/drift\_plot.py} &
-\texttt{python -c "import scripts.drift\_plot as p; p.plot\_panel\_a\_all\_variants()"} &
+\path{scripts/drift_plot.py} &
+\path{python -c "import scripts.drift_plot as p; p.plot_panel_a_all_variants()"} &
 Included &
 Yes &
-\texttt{drift\_analysis/figures/fig\_panel\_a\_mode\_a\_standalone.png}, \texttt{fig\_panel\_a\_mode\_b\_standalone.png}, \texttt{fig\_panel\_a\_mode\_ab\_combined.png}; usually under a few minutes on CPU. &
-The helper auto-selects latest mode result files and uses \texttt{evaluation\_results/no\_nudge/pre\_nudge\_states.json} plus \texttt{evaluation\_results/no\_nudge/lenient\_on\_prenudge.json} for baseline curves; pinning a specific run directory is recommended for byte-identical reruns. \\
+\path{drift_analysis/figures/fig_panel_a_mode_a_standalone.png}, \path{fig_panel_a_mode_b_standalone.png}, \path{fig_panel_a_mode_ab_combined.png}; usually under a few minutes on CPU. &
+The helper auto-selects latest mode result files and uses \path{evaluation_results/no_nudge/pre_nudge_states.json} plus \path{evaluation_results/no_nudge/lenient_on_prenudge.json} for baseline curves; pinning a specific run directory is recommended for byte-identical reruns. \\
 \bottomrule
 \end{longtable}
 \endgroup
