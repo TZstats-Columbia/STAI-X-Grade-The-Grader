@@ -1,5 +1,8 @@
 # LAMBDA Framework Evaluation
 
+> **Published:** Accepted for publication and poster presentation at the **Proceedings of STAI-X 2026** ([statsupai.org/STAIX2026](https://statsupai.org/STAIX2026/index.html)).
+> **arXiv:** [https://arxiv.org/abs/2606.24839](https://arxiv.org/abs/2606.24839)
+
 This repository is a contributor-focused evaluation harness for analyzing how multi-agent data-science outputs are graded. It evaluates LAMBDA on DSGym QRData (153 numerical tasks), and helps you separate true model failures from grading artifacts.
 
 ## Contributor Summary
@@ -133,7 +136,11 @@ Judging (`scripts/judge.py`):
 
 ## Citation
 
-If you use this repository or artifacts, cite the underlying systems:
+If you use this repository or artifacts, please cite:
+
+- TZstats-Columbia (2026), *Grade the Grader: Evaluating LLM-Based Grading of Data Science Agents*, Proceedings of STAI-X 2026. arXiv: [2606.24839](https://arxiv.org/abs/2606.24839)
+
+And the underlying systems:
 
 - Sun et al. (2026), LAMBDA: A Large Model Based Data Agent
 - Nie et al. (2026), DSGym: A Holistic Framework for Evaluating and Training Data Science Agents

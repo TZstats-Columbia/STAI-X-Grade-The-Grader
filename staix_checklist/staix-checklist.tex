@@ -1,0 +1,215 @@
+\documentclass{article}
+
+\usepackage[preprint]{staix_2026}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{enumitem}
+\usepackage{xcolor}
+
+\setlength{\LTpre}{6pt}
+\setlength{\LTpost}{6pt}
+\setlist[itemize]{leftmargin=1.5em}
+
+\newcommand{\fieldTODO}[1]{\textcolor{red}{\bf [FILL: #1]}}
+
+\begin{document}
+
+\section*{STAI-X 2026 Reproducibility Checklist}
+
+\noindent
+\textbf{Accepted STAI-X papers will undergo a reproducibility check.
+Authors should provide code, data, and instructions that are as complete as possible
+so that as many main text figure or table result units as possible can be reproduced.
+For this checklist, authors only need to consider result units that appear as
+figures or tables in the main text;
+appendix and supplementary material results do not need to be included for now.}
+
+\vspace{1ex}
+
+%%% BEGIN AUTHOR INSTRUCTIONS %%%
+For each checklist item below:
+\begin{itemize}
+    \item For Item~1, replace \verb+\answerTODO{}+ with exactly one of \verb+\answerYes{}+, \verb+\answerPartial{}+, \verb+\answerNo{}+, or \verb+\answerNA{}+.
+    \item For Items~2 and 4, replace \verb+\answerTODO{}+ with exactly one of \verb+\answerYes{}+, \verb+\answerNo{}+, or \verb+\answerNA{}+.
+    \item Use \verb+\answerPartial{}+ for Item~1 when coverage is only partial, and explain the partial coverage in the justification.
+    \item Replace \verb+\justificationTODO{}+ with a short 1--3 sentence explanation.
+    \item If code is hosted on GitHub or another repository, provide the URL and the exact branch, tag, release, or commit used for this checklist.
+\end{itemize}
+
+After the numbered checklist, please complete the execution elements table.
+
+%%% END AUTHOR INSTRUCTIONS %%%
+
+\vspace{1ex}
+\noindent
+\textbf{Paper title:} LAMBDA Framework Evaluation (DSGym QRData benchmark and drift analysis) \\
+\textbf{Primary supported platform(s):} Ubuntu Linux (tested in dev container), Python 3.12 for DSGym and Python 3.10+ compatible analysis scripts \\
+\textbf{GitHub / code repository URL (optional):} \url{https://github.com/TZstats-Columbia/STAI-X-Grade-The-Grader} \\
+\textbf{Repository version / location (optional):} branch: main; commit: fb3ae938253dd14d0c8c0481139c7f22eb90b052 \\
+\textbf{arXiv preprint:} \url{https://arxiv.org/abs/2606.24839} \\
+\textbf{Publication venue:} Proceedings of STAI-X 2026 (\url{https://statsupai.org/STAIX2026/index.html}); accepted for publication and poster presentation.
+
+\begin{enumerate}
+
+\item {\bf Main text figure or table reproducibility}
+    \item[] Question: Are the main text figures and tables reproducible from your submitted code on at least one supported platform?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: Reproducibility for this checklist is defined as regenerating main-text figures and tables from the released artifacts in \texttt{evaluation\_results/} (and derived outputs in \texttt{drift\_analysis/}) using the provided post-processing scripts. This does not require re-running the original LLM benchmark trajectories.
+    \item[] Guidelines:
+    \begin{itemize}
+        \item Main text outputs should include the paper's central figures and tables from the main text.
+        \item If only a subset is reproducible, answer \answerPartial{} and specify which outputs are omitted or blocked.
+        \item If no main text outputs are reproducible from the release materials, answer \answerNo{} and identify the blocking issue.
+    \end{itemize}
+
+\item {\bf Dependency specification}
+    \item[] Question: Is a dependency specification included?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: Dependency specifications are included in \texttt{LAMBDA/requirements.txt} and \texttt{DSGym/pyproject.toml}. Setup and run commands are documented in the repository \texttt{README.md} and \texttt{scripts/README.md}.
+    \item[] Guidelines:
+    \begin{itemize}
+        \item Examples include \verb+requirements.txt+, \verb+environment.yml+, \verb+renv.lock+, \verb+Project.toml+, Dockerfiles, or explicit system package lists.
+    \end{itemize}
+
+\item {\bf Data availability}
+    \item[] Question: What is the availability status of the data required for the main text results?
+    \item[] Answer: Included
+    \item[] Justification: The data required for the checklist's reproducibility scope are the released run and analysis artifacts included in this repository (notably \texttt{evaluation\_results/} and \texttt{drift\_analysis/}). These are sufficient to regenerate the listed main-text post-processing tables and figures.
+    \item[] Guidelines:
+    \begin{itemize}
+        \item Use \textbf{Included} if the required data are bundled directly with the release materials.
+        \item Use \textbf{Public} if the required data are available through public links or repositories with clear access instructions.
+        \item Use \textbf{Partly available} if only a subset of the required data are included or publicly available.
+        \item Use \textbf{Restricted} if the main results depend on data that require controlled, licensed, or case-by-case access.
+        \item Use \textbf{Not available} if the required data cannot be made available to STAI-X organizers or readers.
+        \item The justification should state which parts are available, which parts are restricted or missing, and whether a reduced or demo substitute is provided.
+    \end{itemize}
+
+\item {\bf External services, credentials, or hosted infrastructure}
+\label{item:external-services}
+    \item[] Question: Are any external services, credentials, hosted models, public APIs,
+    paid APIs, rate limited APIs, external database endpoints,
+    or similar hosted dependencies required?
+    \item[] Answer: \answerNo{}
+    \item[] Justification: For the checklist reproduction path, we only regenerate outputs from included artifacts in \texttt{evaluation\_results/} and related analysis files. This post-processing path does not require hosted APIs, external credentials, or mutable external endpoints.
+    \item[] Guidelines:
+    \begin{itemize}
+        \item Answer \answerYes{} if reproduction requires any external hosted dependency
+        (for example, hosted models, public or paid APIs, rate limited APIs,
+        external database endpoints, private infrastructure, gated services,
+        non-public credentials, or mutable public endpoints); otherwise answer \answerNo{}.
+    \end{itemize}
+
+\end{enumerate}
+
+\paragraph{Execution Elements Table Requirements}
+\begin{itemize}
+    \item For this checklist, include only main text figure or table result units. Do not include appendix
+    or supplementary material results for now.
+    \item Complete one row per main text figure or table result unit that requires running
+    experiments, processing data, or producing released outputs.
+    \item Each row must describe exactly one main text figure or one main text table result unit.
+    Do not combine multiple result units in one row, even if they are produced by the same
+    script, command, or workflow.
+    \item Do not include purely conceptual workflow diagrams, architecture diagrams,
+    or schematic figures unless they are generated from experiment data or release artifacts.
+    \item Use exact relative paths and commands whenever possible.
+    \item In the result description column, state any expected tolerance, randomness,
+    or approximate-match criteria when exact agreement with the manuscript value is not expected.
+    \item In the reproducibility column, enter exactly one of \answerYes{},
+    \answerPartial{}, or \answerNo{} for the corresponding result item.
+    \item If reproducibility is \answerYes{} or \answerPartial{}, fill in the expected output and runtime column.
+    If reproducibility is \answerNo{}, leave the expected output and runtime column blank; this result item
+    will not be included in the STAI-X reproducibility check.
+    \item If reproducibility is \answerPartial{} or \answerNo{}, explain the omitted or blocked parts
+    in the notes on computation and stability column.
+    \item In the notes on computation and stability column, state any large compute requirement
+    (for example, LLM fine tuning or large model training) or reproducibility stability issue
+    (for example, live LLM API calls, hosted judges, mutable external APIs, or nondeterministic services).
+\end{itemize}
+
+\begingroup
+\scriptsize
+\setlength{\tabcolsep}{1pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.10\linewidth}%
+                  >{\raggedright\arraybackslash}p{0.16\linewidth}%
+                  >{\raggedright\arraybackslash}p{0.10\linewidth}%
+                  >{\raggedright\arraybackslash}p{0.18\linewidth}%
+                  >{\raggedright\arraybackslash}p{0.10\linewidth}%
+                  >{\raggedright\arraybackslash}p{0.08\linewidth}%
+                  >{\raggedright\arraybackslash}p{0.12\linewidth}%
+                  >{\raggedright\arraybackslash}p{0.12\linewidth}@{}}
+\toprule
+\textbf{Paper locator} &
+\textbf{Result description and tolerance} &
+\textbf{Entrypoint} &
+\textbf{Canonical command} &
+\textbf{Data availability} &
+\textbf{Repro\-ducibility} &
+\textbf{Expected output and runtime} &
+\textbf{Notes on computation and stability} \\
+\midrule
+\endfirsthead
+
+\toprule
+\textbf{Paper locator} &
+\textbf{Result description and tolerance} &
+\textbf{Entrypoint} &
+\textbf{Canonical command} &
+\textbf{Data availability} &
+\textbf{Repro\-ducibility} &
+\textbf{Expected output and runtime} &
+\textbf{Notes on computation and stability} \\
+\midrule
+\endhead
+
+Main text table: mode comparison summary &
+Strict and lenient accuracy for Mode A vs Mode B on QRData; values should match exactly when using the same input run directory. &
+\texttt{scripts/generate\_paper\_results.py} &
+\texttt{python -u scripts/generate\_paper\_results.py --input-dir evaluation\_results/run\_20260509\_144605\_numerical\_rerun --output-dir evaluation\_results --run-name qrdata\_lambda\_inproc} &
+Included &
+Yes &
+\texttt{evaluation\_results/table\_mode\_comparison.csv} and related \texttt{.tex/.txt}; typically a few minutes on CPU. &
+Uses released run artifacts; no heavy compute beyond local CSV/JSON processing and plotting. \\
+\addlinespace
+
+Main text table: all-task outcomes and nudge effectiveness &
+Per-task outcome taxonomy and nudge-related aggregates; exact match expected for a fixed input run directory. &
+\texttt{scripts/generate\_paper\_results.py} &
+\texttt{python -u scripts/generate\_paper\_results.py --input-dir evaluation\_results/run\_20260509\_144605\_numerical\_rerun --output-dir evaluation\_results --run-name qrdata\_lambda\_inproc} &
+Included &
+Yes &
+\texttt{evaluation\_results/table\_all\_task\_outcomes.csv} and \texttt{evaluation\_results/table\_nudge\_effectiveness.csv}; typically a few minutes on CPU. &
+Deterministic post-processing from stored JSON outputs; no external API calls required for this step. \\
+\addlinespace
+
+Main text figure: drift trajectory curves &
+Anchoring trajectory and drift trend views over turns/tokens/seconds; curves should match up to plotting backend and minor rendering differences. &
+\texttt{scripts/drift\_analysis.py} and \texttt{scripts/drift\_plot.py} &
+\texttt{python -u scripts/drift\_analysis.py \&\& python -u scripts/drift\_plot.py} &
+Included &
+Yes &
+\texttt{drift\_analysis/figures/fig\_drift\_trajectory\_turn.png} (and tokens/seconds variants); typically minutes on CPU. &
+Relies on local result JSON discovery under \texttt{evaluation\_results/}; no GPUs or paid APIs needed for plotting. \\
+\addlinespace
+
+Main text figure: Panel A variant comparison (Mode A / Mode B / combined) &
+Smoothed strict/lenient performance with and without nudging; trend agreement expected, with exact values determined by selected latest run files. &
+\texttt{scripts/drift\_plot.py} &
+\texttt{python -c "import scripts.drift\_plot as p; p.plot\_panel\_a\_all\_variants()"} &
+Included &
+Yes &
+\texttt{drift\_analysis/figures/fig\_panel\_a\_mode\_a\_standalone.png}, \texttt{fig\_panel\_a\_mode\_b\_standalone.png}, \texttt{fig\_panel\_a\_mode\_ab\_combined.png}; usually under a few minutes on CPU. &
+The helper auto-selects latest mode result files and uses \texttt{evaluation\_results/no\_nudge/pre\_nudge\_states.json} plus \texttt{evaluation\_results/no\_nudge/lenient\_on\_prenudge.json} for baseline curves; pinning a specific run directory is recommended for byte-identical reruns. \\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\end{document}
