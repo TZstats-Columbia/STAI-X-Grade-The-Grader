@@ -178,7 +178,7 @@ Strict and lenient accuracy for Mode A vs Mode B on QRData; values should match 
 \path{scripts/generate_paper_results.py} &
 \path{python -u scripts/generate_paper_results.py --input-dir evaluation_results/run_20260509_144605_numerical_rerun --output-dir evaluation_results --run-name qrdata_lambda_inproc} &
 Included &
-Yes &
+\answerYes{} &
 \path{evaluation_results/table_mode_comparison.csv} and related \path{.tex/.txt}; typically a few minutes on CPU. &
 Uses released run artifacts; no heavy compute beyond local CSV/JSON processing and plotting. \\
 \addlinespace
@@ -188,7 +188,7 @@ Per-task outcome taxonomy and nudge-related aggregates; exact match expected for
 \path{scripts/generate_paper_results.py} &
 \path{python -u scripts/generate_paper_results.py --input-dir evaluation_results/run_20260509_144605_numerical_rerun --output-dir evaluation_results --run-name qrdata_lambda_inproc} &
 Included &
-Yes &
+\answerYes{} &
 \path{evaluation_results/table_all_task_outcomes.csv} and \path{evaluation_results/table_nudge_effectiveness.csv}; typically a few minutes on CPU. &
 Deterministic post-processing from stored JSON outputs; no external API calls required for this step. \\
 \addlinespace
@@ -198,7 +198,7 @@ Anchoring trajectory and drift trend views over turns/tokens/seconds; curves sho
 \path{scripts/drift_analysis.py} and \path{scripts/drift_plot.py} &
 \path{python -u scripts/drift_analysis.py && python -u scripts/drift_plot.py} &
 Included &
-Yes &
+\answerYes{} &
 \path{drift_analysis/figures/fig_drift_trajectory_turn.png} (and tokens/seconds variants); typically minutes on CPU. &
 Relies on local result JSON discovery under \path{evaluation_results/}; no GPUs or paid APIs needed for plotting. \\
 \addlinespace
@@ -208,7 +208,7 @@ Smoothed strict/lenient performance with and without nudging; trend agreement ex
 \path{scripts/drift_plot.py} &
 \path{python -c "import scripts.drift_plot as p; p.plot_panel_a_all_variants()"} &
 Included &
-Yes &
+\answerYes{} &
 \path{drift_analysis/figures/fig_panel_a_mode_a_standalone.png}, \path{fig_panel_a_mode_b_standalone.png}, \path{fig_panel_a_mode_ab_combined.png}; usually under a few minutes on CPU. &
 The helper auto-selects latest mode result files and uses \path{evaluation_results/no_nudge/pre_nudge_states.json} plus \path{evaluation_results/no_nudge/lenient_on_prenudge.json} for baseline curves; pinning a specific run directory is recommended for byte-identical reruns. \\
 \bottomrule
